@@ -12,7 +12,7 @@ description: "Ivan Begtin: founder of Infoculture and of the Dateno dataset sear
 
 </div>
 
-**Ivan Begtin** works on open data: he collects and analyses government and research data, builds services that help people find it, and writes about how it is published. He is the founder and CTO of the [Dateno](https://dateno.io/) dataset search engine, the founder and director of the non-profit Infoculture ("Information Culture"), and a co-founder of the Open Data Armenia project ([opendata.am](https://opendata.am/)).
+**Ivan Begtin** works on open data: he collects and analyses government and research data, builds services that help people find it, and writes about how it is published. He is the founder and CTO of the [Dateno](https://dateno.io/) dataset search engine, the founder of the non-profit Infoculture ("Information Culture"), and a co-founder of the Open Data Armenia project ([opendata.am](https://opendata.am/)).
 
 He has worked on government openness and open data since 2009, and on data catalogs since 2010. This book grew out of the same work. He started the catalog registry from which the book's figures are calculated for his own projects, and many examples and counts in the chapters come from his notes.
 
@@ -22,7 +22,7 @@ Ivan Begtin has worked in IT since 1999. He started out administering Unix serve
 
 In 2009 he launched the project "The State and Its Information" (opengovdata.ru), with news and a knowledge base on open government data in Russia. The project ran until 2015. At the same time he began saving copies of government websites that were being closed or changed.
 
-In 2010 he became one of the founders of the Apps4Russia contest, in which developers built applications on government data. In March 2012 the contest's founders set up the non-profit Infoculture, and Ivan Begtin has led it ever since. Infoculture's projects include Goszatraty (clearspending.ru), an open database of government contracts, and the annual Open Data Day in Moscow.
+In 2010 he became one of the founders of the Apps4Russia contest, in which developers built applications on government data. In March 2012 he and the contest's other founders set up the non-profit Infoculture. Infoculture's projects include Goszatraty (clearspending.ru), an open database of government contracts, and the annual Open Data Day in Moscow.
 
 From 2019 to 2021 he headed the Open Data project area at the Accounts Chamber of Russia. There a team of six built the Gosraskhody portal (spending.gov.ru) in four and a half months. It launched in November 2019 with contracts, subsidies and spending on national projects, and the data itself was served as open data and through an API.
 

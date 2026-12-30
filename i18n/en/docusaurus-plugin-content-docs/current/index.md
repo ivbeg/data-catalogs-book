@@ -21,7 +21,7 @@ pagination_next: basics/what-is-a-data-catalog
 
 ![Portrait of Ivan Begtin](/img/author/ivan-begtin.webp)
 
-**Author: Ivan Begtin**, founder and director of the non-profit Infoculture ("Information Culture"), founder and CTO of the [Dateno](https://dateno.io/) dataset search engine. He has worked on open data since 2009 and on catalogs since 2010: from the community Hub of Open Data to the worldwide catalog registry from which this book's figures are calculated. More in the chapter ["About the Author"](./13-about-the-author.md).
+**Author: Ivan Begtin**, founder of the non-profit Infoculture ("Information Culture"), founder and CTO of the [Dateno](https://dateno.io/) dataset search engine. He has worked on open data since 2009 and on catalogs since 2010: from the community Hub of Open Data to the worldwide catalog registry from which this book's figures are calculated. More in the chapter ["About the Author"](./13-about-the-author.md).
 
 </div>
 
